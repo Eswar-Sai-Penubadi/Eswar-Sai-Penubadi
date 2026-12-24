@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-labelledby="title desc">
+<title id="title">Eswar Sai Penubadi · Electrical Engineering at IIT Bhubaneswar</title>
+<desc id="desc">Over the same 30-minute simulated drive, energy use rose from 3.552 kWh with no payload to 4.642 kWh with 500 kg.</desc>
+<rect width="1000" height="224" rx="18" fill="#112e32"/>
+<g font-family="system-ui, sans-serif">
+<g fill="#91ecce" font-size="14" font-weight="600" letter-spacing="2"><text x="37" y="53">IIT BHUBANESWAR</text></g>
+<text x="35" y="115" font-weight="700" fill="#fff" font-size="43" letter-spacing="-1.6">Eswar Sai Penubadi</text>
+<text x="38" y="158" fill="#cce1df" font-size="22">Electrical Engineering</text>
+<path d="M503 33V191" stroke="#365459"/>
+<text x="548" y="31" font-weight="600" font-size="15" fill="#e5f2ed">Simulated drive · cumulative energy (kWh)</text>
+<path d="M548 64H848 M548 122H848 M548 180H848 M548 41V180 M698 41V180 M848 41V180" stroke="#325357" stroke-width="1.2"/>
+<polyline fill="none" stroke="#83ebcd" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" points="548,180.00 553,176.03 558,171.24 563,167.47 568,165.38 573,164.40 578,164.05 583,163.82 588,162.54 593,159.29 598,154.57 603,150.25 608,147.55 613,146.24 618,145.66 623,145.49 628,144.79 633,142.30 638,137.98 643,133.31 648,129.95 653,128.18 658,127.39 663,127.10 668,126.76 673,125.07 678,121.33 683,116.55 688,112.55 693,110.26 698,109.15 703,108.75 708,108.54 713,107.50 718,104.51 723,99.90 728,95.44 733,92.51 738,91.03 743,90.39 748,90.22 753,89.64 758,87.46 763,83.31 768,78.56 773,74.96 778,73.02 783,72.12 788,71.83 793,71.54 798,70.09 803,66.61 808,61.85 813,57.68 818,55.16 823,53.94 828,53.44 833,53.27 838,52.43 843,49.70 848,45.38"/>
+<polyline fill="none" stroke="#ffc580" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" points="548,180.00 553,176.98 558,173.30 563,170.37 568,168.75 573,168.02 578,167.76 583,167.59 588,166.63 593,164.17 598,160.57 603,157.21 608,155.12 613,154.10 618,153.70 623,153.55 628,153.03 633,151.17 638,147.87 643,144.24 648,141.63 653,140.27 658,139.69 663,139.49 668,139.23 673,137.95 678,135.11 683,131.43 688,128.35 693,126.55 698,125.74 703,125.42 708,125.28 713,124.49 718,122.23 723,118.69 728,115.24 733,112.98 738,111.85 743,111.39 748,111.21 753,110.81 758,109.15 763,105.99 768,102.34 773,99.55 778,98.05 783,97.38 788,97.15 793,96.94 798,95.84 803,93.20 808,89.55 813,86.33 818,84.39 823,83.46 828,83.08 833,82.97 838,82.30 843,80.27 848,76.99"/>
+<g font-size="14.5" fill="#bed7d3"><text x="544" y="202">0</text><text x="688" y="202">15</text><text x="803" y="202">30 min</text></g>
+<g font-weight="600" font-size="15.5"><circle cx="848" cy="45.38" r="4" fill="#83ebcd"/><text x="865" y="50" fill="#83ebcd">500 kg · 4.64</text>
+<circle cx="848" cy="76.99" r="4" fill="#ffc580"/><text x="865" y="82" fill="#ffc580">0 kg · 3.55</text></g>
+</g></svg>
